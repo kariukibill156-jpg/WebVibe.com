@@ -1,11 +1,418 @@
 <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Awesome Site</title>
+  <style>
+    /* General styles */
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f5f5f5;
+      color: #333;
+    }
+
+    /* Header with navigation */
+    header {
+      background: #ff4d6d;
+      color: white;
+      padding: 15px 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 1.5rem;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin-left: 20px;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    nav a:hover {
+      color: #ffe0e6;
+    }
+
+    /* Hero section */
+    .hero {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      height: 80vh;
+      background: url('img/hero.jpg') no-repeat center center/cover;
+      text-align: center;
+      color: white;
+    }
+
+    .hero h1 {
+      font-size: 3rem;
+      margin: 0;
+    }
+
+    .hero p {
+      font-size: 1.2rem;
+      margin: 10px 0 20px;
+    }
+
+    .hero button {
+      padding: 10px 20px;
+      font-size: 1rem;
+      background: #ff4d6d;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .hero button:hover {
+      background: #ff1a4d;
+    }
+
+    /* About Section */
+    .about {
+      padding: 60px 20px;
+      text-align: center;
+      background: white;
+    }
+
+    .about h2 {
+      font-size: 2rem;
+      margin-bottom: 20px;
+      color: #ff4d6d;
+    }
+
+    .about p {
+      max-width: 600px;
+      margin: auto;
+      font-size: 1.1rem;
+      line-height: 1.6;
+    }
+
+    /* Contact Section */
+    .contact {
+      padding: 60px 20px;
+      text-align: center;
+      background: #ffe0e6;
+    }
+
+    .contact h2 {
+      font-size: 2rem;
+      margin-bottom: 20px;
+      color: #ff4d6d;
+    }
+
+    .contact form {
+      max-width: 400px;
+      margin: auto;
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+    }
+
+    .contact input,
+    .contact textarea {
+      padding: 10px;
+      border: 1px solid #ff4d6d;
+      border-radius: 5px;
+      font-size: 1rem;
+    }
+
+    .contact button {
+      padding: 10px;
+      background: #ff4d6d;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      font-size: 1rem;
+      transition: 0.3s;
+    }
+
+    .contact button:hover {
+      background: #ff1a4d;
+    }
+
+    /* Footer */
+    footer {
+      background: #333;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>MySite</h1>
+    <nav>
+      <a href="#hero">Home</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section id="hero" class="hero">
+    <h1>Hello, World!</h1>
+    <p>Welcome to my stylish website.</p>
+    <button>Explore</button>
+  </section>
+
+  <section id="about" class="about">
+    <h2>About Me</h2>
+    <p>
+      I’m building this website to learn, create, and share my ideas with the world.
+      Using HTML and CSS, I’m making every section clean, responsive, and beautiful.
+    </p>
+  </section>
+
+  <section id="contact" class="contact">
+    <h2>Contact Me</h2>
+    <form>
+      <input type="text" placeholder="Your Name" required>
+      <input type="email" placeholder="Your Email" required>
+      <textarea rows="5" placeholder="Your Message" required></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+  </section>
+
+  <footer>
+    &copy; 2026 My Awesome Site. All rights reserved.
+  </footer>
+
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Awesome Site</title>
+  <style>
+    /* General styles */
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f5f5f5;
+      color: #333;
+    }
+
+    /* Header with navigation */
+    header {
+      background: #ff4d6d;
+      color: white;
+      padding: 15px 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 1.5rem;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin-left: 20px;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    nav a:hover {
+      color: #ffe0e6;
+    }
+
+    /* Hero section */
+    .hero {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      height: 80vh;
+      background: url('img/hero.jpg') no-repeat center center/cover;
+      text-align: center;
+      color: white;
+    }
+
+    .hero h1 {
+      font-size: 3rem;
+      margin: 0;
+    }
+
+    .hero p {
+      font-size: 1.2rem;
+      margin: 10px 0 20px;
+    }
+
+    .hero button {
+      padding: 10px 20px;
+      font-size: 1rem;
+      background: #ff4d6d;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .hero button:hover {
+      background: #ff1a4d;
+    }
+
+    /* About Section */
+    .about {
+      padding: 60px 20px;
+      text-align: center;
+      background: white;
+    }
+
+    .about h2 {
+      font-size: 2rem;
+      margin-bottom: 20px;
+      color: #ff4d6d;
+    }
+
+    .about p {
+      max-width: 600px;
+      margin: auto;
+      font-size: 1.1rem;
+      line-height: 1.6;
+    }
+
+    /* Footer */
+    footer {
+      background: #333;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>MySite</h1>
+    <nav>
+      <a href="#hero">Home</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section id="hero" class="hero">
+    <h1>Hello, World!</h1>
+    <p>Welcome to my stylish website.</p>
+    <button>Explore</button>
+  </section>
+
+  <section id="about" class="about">
+    <h2>About Me</h2>
+    <p>
+      I’m building this website to learn, create, and share my ideas with the world.
+      Using HTML and CSS, I’m making every section clean, responsive, and beautiful.
+    </p>
+  </section>
+
+  <footer>
+    &copy; 2026 My Awesome Site. All rights reserved.
+  </footer>
+
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Awesome Site</title>
+  <style>
+    /* General styles */
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f5f5f5;
+      color: #333;
+    }
+
+    /* Header */
+    header {
+      background: #ff4d6d;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+
+    /* Hero section */
+    .hero {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      height: 80vh;
+      background: url('img/hero.jpg') no-repeat center center/cover;
+      text-align: center;
+      color: white;
+    }
+
+    .hero h1 {
+      font-size: 3rem;
+      margin: 0;
+    }
+
+    .hero p {
+      font-size: 1.2rem;
+      margin: 10px 0 20px;
+    }
+
+    .hero button {
+      padding: 10px 20px;
+      font-size: 1rem;
+      background: #ff4d6d;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .hero button:hover {
+      background: #ff1a4d;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Welcome to My Site</h1>
+  </header>
+
+  <section class="hero">
+    <h1>Hello, World!</h1>
+    <p>This is my first stylish homepage.</p>
+    <button>Explore</button>
+  </section>
+
+</body>
+</html>
+<!DOCTYPE html>
 <html>
   <head>
     <meta charset="utf-8">
     <meta name="description" content="Affordable and professional web design">
 	  <meta name="keywords" content="web design, affordable web design, professional web design">
   	<meta name="author" content="Brad Traversy">
-    <title>Karis Web Designer | Welcome</title>
+    <title>Acme Web Deisgn | Welcome</title>
     <link rel="stylesheet" href="./css/style.css">
     <link rel="icon" href="img/favicon.png">
   </head>
@@ -13,7 +420,7 @@
     <header>
       <div class="container">
         <div id="branding">
-          <h1><span class="highlight">Agalla</span> Kariuki </h1>
+          <h1><span class="highlight">Acme</span> Web Design</h1>
         </div>
         <nav>
           <ul>
@@ -27,14 +434,14 @@
 
     <section id="showcase">
       <div class="container">
-        <h1>Hi, I'm Bill Kariuki</h1>
-        <p>Certified Ethical Hacker (CEH) and Green Web Networking Certified professional. Alumni Computer science Student at Mount Kenya University (MKU) With Proven Experience as ICT Officer, Penetration Tester, and Google Developers group lead. Passionate about system administration, cyber security and innovative software solutions.</p>
+        <h1>Affordable Professional Web Design</h1>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Etiam eu luctus ipsum, rhoncus semper magna. Nulla nec magna sit amet sem interdum condimentum.</p>
       </div>
     </section>
 
     <section id="newsletter">
       <div class="container">
-        <h1>Subscribe To Our Newsletter </h1>
+        <h1>Subscribe To Our Newsletter</h1>
         <form>
           <input type="email" placeholder="Enter Email..." required>
           <button type="submit" class="button_1">Subscribe</button>
@@ -46,52 +453,68 @@
       <div class="container">
         <div class="box">
           <img src="./img/logo_html.png">
-          <h3>Cyber Security Solutions</h3>
-          <p>Comprehensive Security Audits and Penetration Testing Services</p>
-                  <p>✔️ Penetration Testing</p>
-                  ✔️ Security Audits 
-                       <p>✔️ Vulnerability Assessment </p>
+          <h3>HTML5 Markup</h3>
+          <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus mi augue, viverra sit amet ultricies</p>
         </div>
         <div class="box">
           <img src="./img/logo_css.png">
-          <h3>Education and Training</h3>
-          <p>Specialized Educational Programs From Cyber Security Fundamentals To Kid Coding</p>
-             <p>✔️ Programming and Tech Training</p>
-                  <p>✔️ DigiHub Kids Coding Club</p>
-             
+          <h3>CSS3 Styling</h3>
+          <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus mi augue, viverra sit amet ultricies</p>
         </div>
         <div class="box">
           <img src="./img/logo_brush.png">
-          <h3>UI/UX Design</h3>
-          <p>Comprehensive User-Centerd Design Solution For Optimal Digital Experience </p>
-          
-          
-             <p>✔️ UI/UX Research and Design</p>
-                  <p>✔️ Code Typing and Testing  </p>
+          <h3>Graphic Design</h3>
+          <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus mi augue, viverra sit amet ultricies</p>
         </div>
       </div>
     </section>
 
     <footer>
-               <h3>Let's Connect</h3>
-                      <p>Always open to discussing new opportunities 
-                      and interesting projects</p>
-                      
-                      
-                      
-                      📶📶📶
-                         <h3>Quick Links</h3>
-                     <p>About</p>
-                             <p>Projects</p>
-                                     <p>Skills</p>
-                                         <p>Contact</p>    
-                                         <p>___________________________________________________________________</p>
-       
-     
-                      
-                      
-                      
-      <p>Agalla Web Designer, Copyright All Rights Reserved &copy; 2026  </p>
+      <p>Acme Web Deisgn, Copyright &copy; 2019</p>
     </footer>
+    <!-- Add this just before </body> -->
+<script>
+  // Smooth scroll for navigation links
+  const links = document.querySelectorAll('nav a');
+
+  links.forEach(link => {
+    link.addEventListener('click', function(e) {
+      e.preventDefault(); // Prevent default jump
+      const targetId = this.getAttribute('href').substring(1);
+      const target = document.getElementById(targetId);
+      target.scrollIntoView({ behavior: 'smooth' });
+    });
+  });
+
+  // Contact form submission popup
+  const form = document.querySelector('form');
+  form.addEventListener('submit', function(e) {
+    e.preventDefault(); // Prevent actual form submission
+    alert('Thank you! Your message has been sent. 💌');
+    form.reset(); // Clear the form fields
+  });
+</script>
   </body>
 </html>
+<!-- Add this just before </body> -->
+<script>
+  // Smooth scroll for navigation links
+  const links = document.querySelectorAll('nav a');
+
+  links.forEach(link => {
+    link.addEventListener('click', function(e) {
+      e.preventDefault(); // Prevent default jump
+      const targetId = this.getAttribute('href').substring(1);
+      const target = document.getElementById(targetId);
+      target.scrollIntoView({ behavior: 'smooth' });
+    });
+  });
+
+  // Contact form submission popup
+  const form = document.querySelector('form');
+  form.addEventListener('submit', function(e) {
+    e.preventDefault(); // Prevent actual form submission
+    alert('Thank you! Your message has been sent. 💌');
+    form.reset(); // Clear the form fields
+  });
+</script>
